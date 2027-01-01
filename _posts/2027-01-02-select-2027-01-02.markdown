@@ -1,0 +1,3 @@
+<ul>
+  <li>[<a href="http://www.nature.com/nrg/current_issue/rss/">NatRevGenet</a>]<a href="https://www.nature.com/articles/s41576-026-01032-3">Generative genome design with DNA language models</a>. Samuel H. King 2026-11-17</li>
+</ul>
